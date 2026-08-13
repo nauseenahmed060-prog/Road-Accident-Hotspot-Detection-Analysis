@@ -1,0 +1,13 @@
+:root{
+    --main-asset-color: #7678ed;
+    --main-asset-hover: #4e51b3;
+}
+
+.button-color{
+    background-color: var(--main-asset-color);
+    color: #fff;
+}
+
+.button-color:hover{
+    background-color: var(--main-asset-hover);
+}
